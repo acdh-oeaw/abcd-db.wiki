@@ -3,9 +3,7 @@ Welcome to the abcd-db wiki!
 
 get the data
 
-* in the list view of e.g. Event class select those properties/columns you'd like to donwload, e.g. https://abcd.acdh-dev.oeaw.ac.at/archiv/event/?columns=main_text&columns=notes_lit&columns=notes_img&columns=notes_facs&columns=notes_archive&columns=notes_text&Filter=Search
-
-* click on the Download drop down button and select "CSV" (you are downloading about 10MB, so there might be some chances you run into some timeout issues, but I tried to download the data selected above as CSV which worked)
+* from the gsheets [Bruckner_DB_20220204](https://docs.google.com/spreadsheets/d/1oG_DsN_MkAXg8mR-WmPANMyuZYbWllsNLQ6blGE_70E) and [Literatur_DB_20220204](https://docs.google.com/spreadsheets/d/17lfhVUW6RYSdwkSoginK0uKMI_Dn-iGPgAw1wcKgnHI)
 
 save the data and use it to process/play/tryout
 
